@@ -1,1 +1,1 @@
-Welcome to the website wiki!
+A ideia desse GitBook é conter o conteúdo do site de forma centralizada.
